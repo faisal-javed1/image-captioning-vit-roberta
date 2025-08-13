@@ -32,10 +32,10 @@ As we can see from above, The ViT transformer encodes the Information from the I
 #### All the training captions and Image file names are stored in [data.json](/data.json). You can download the images from [here]( https://www.kaggle.com/datasets/adityajn105/flickr8k)
 
 ### Step 1 - Train Decoder Model on the corpus of captions 
-(You can build your own Tokenizer from scratch as done in the [IPYNB](https://github.com/minhalawais/Image-Captioning-Using-ViT-Reoberta) above) 
+(You can build your own Tokenizer from scratch as done in the [IPYNB](https://github.com/faisal-javed1/Image-Captioning-Using-ViT-Reoberta) above) 
 
 ### Step 2 - Train Vision Encoder Decoder model
-(Refer [IPYNB] (https://github.com/minhalawais/Image-Captioning-Using-ViT-Reoberta))
+[IPYNB](https://github.com/faisal-javed1/Image-Captioning-Using-ViT-Reoberta)
 
 # Results
 After training the model only 20% of data for 2 iteration (due to compute unavailability) we can see we get a precision of 15% and recall of 15.5% on test data from below.
